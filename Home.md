@@ -24,7 +24,7 @@ Location of external storage loaded from CrypOne.ini file or if not specified th
 Note: For security it is very advisable to have a key copy on few USB sticks.
 Note: There is no checking for correctly entered PIN during decoding. If PIN will wrong key will not be decrypted correctly.
 
-**$ CryptOne encrypt <folder> [ < output-file-name > ]**
+**$ CryptOne encrypt < folder > [ < output-file-name > ]**
 
 Compress and encrypt folder 'folder'. First folder TARed and compressed, then key loaded from external storage, PIN entered and file encrypted. If output file name not specified then default filename is used: _crypt-one-data.tar.gz.enc_
 This operation only encrypt, not upload to cloud.
@@ -50,20 +50,20 @@ If no filename specified then default filename is used: _crypt-one-data.tar.gz.e
 No USB stick required for operation.
 
 
-**$ CryptOne down <cloud-id> [ < filename > ]**
+**$ CryptOne down < cloud-id > [ < filename > ]**
 
 Download encrypted file from clould. Cloud-id is number 0..N which correspond to pre-configured clouds in file CryptOne.ini
 If no filename specified then default filename is used: _crypt-one-data.tar.gz.enc_
 No USB stick required for operation.
 
 
-**$ CryptOne push <folder-name> <cloud-id>**
+**$ CryptOne push < older-name > < cloud-id >**
 
 Combines operations 'encrypt' and 'up'. Compress, encrypt and upload folder to cloud. All operations in single command
 USB stick required
 
 
-**$ CryptOne pull <cloud-id> [ < filename > ]**
+**$ CryptOne pull < cloud-id > [ < filename > ]**
 
 Combines operations 'down' and 'decrypt'. Download file from folder, decomress and decrypt. All operations in single command
 If no filename specified then default filename is used: _crypt-one-data.tar.gz.enc_
