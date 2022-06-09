@@ -17,14 +17,14 @@ Secret key generated securely using libcrypto, then XORed with hash of salted PI
 
 # Command line options
 
-### $ CryptOne generate-key 
+**$ CryptOne generate-key **
 
 Generates new secret key, ask PIN, store key to external storage (USB stick) to file _key0001.ekey_
 Location of external storage loaded from CrypOne.ini file or if not specified there then first automatically detected removable drive used.
 Note: For security it is very advisable to have a key copy on few USB sticks.
 Note: There is no checking for correctly entered PIN during decoding. If PIN will wrong key will not be decrypted correctly.
 
-### $ CryptOne encrypt <folder> [ <output-file-name> ]
+**$ CryptOne encrypt <folder> [ < output-file-name > ]**
 
 Compress and encrypt folder 'folder'. First folder TARed and compressed, then key loaded from external storage, PIN entered and file encrypted. If output file name not specified then default filename is used: _crypt-one-data.tar.gz.enc_
 This operation only encrypt, not upload to cloud.
