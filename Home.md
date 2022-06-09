@@ -37,12 +37,6 @@ USB stick required, PIN entered.
 Decrypted file then uncompressed to original folder name.
 
 
-**$ CryptOne up < cloud-id >*
-
-Uploads encrypted file to clould. Cloud-id is number 0..N which correspond to pre-configured clouds in file CryptOne.ini
-No USB stick required for operation.
-
-
 **$ CryptOne up <cloud-id> [ < filename > ]**
 
 Uploads encrypted file to clould. Cloud-id is number 0..N which correspond to pre-configured clouds in file CryptOne.ini
